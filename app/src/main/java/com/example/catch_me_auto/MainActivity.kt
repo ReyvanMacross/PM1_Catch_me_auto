@@ -14,7 +14,7 @@ class MainActivity : AppCompatActivity() {
 
         Handler().postDelayed(object : Runnable {
             override fun run() {
-                val intent: Intent = Intent(this@MainActivity, HomeActivity::class.java)
+                val intent: Intent = Intent(this@MainActivity, LoginActivity::class.java)
                 startActivity(intent)
                 finish()
             }
