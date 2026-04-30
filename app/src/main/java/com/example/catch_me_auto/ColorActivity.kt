@@ -80,7 +80,7 @@ class ColorActivity : AppCompatActivity() {
                 carSwitcher.outAnimation = AnimationUtils.loadAnimation(this, R.anim.slide_out_right)
             }
 
-            carSwitcher.setImageResource(carImages[index]) // SEKARANG SUDAH AKTIF
+            carSwitcher.setImageResource(carImages[index])
             tvSelectedColor.text = "Cat: ${colorNames[index]}"
             currentImageIndex = index
         }
